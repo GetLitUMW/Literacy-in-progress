@@ -1,0 +1,7 @@
+Digital Storyboard Final — Making the Invisible Visible
+
+Primary submission: https://getlitumw.github.io/Literacy-in-progress/digital-storyboard-final/
+
+This public website contains the complete fifteen-panel digital storyboard, embedded 3:39 Cyber Map motion study, accessible timecoded transcript, academic analysis, design and production documentation, reflective statement, references, compliance matrix, and downloadable 38-page PDF.
+
+Each panel includes a “Watch this scene” control that seeks the motion study to its verified timestamp. The page also provides captions, keyboard-operable navigation, visible focus indicators, responsive layouts, and reduced-motion support.
