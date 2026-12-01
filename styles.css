@@ -112,6 +112,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--rose); outline-
 .module-fourteen .reflection-section + .reflection-section { margin-top: 42px; }
 .module-fourteen .reflection-section p:last-child { margin-bottom: 0; }
 .module-fourteen .concluding-section { margin-top: 58px; }
+.module-fifteen .reflection-section + .reflection-section { margin-top: 42px; }
+.module-fifteen .reflection-section p:last-child { margin-bottom: 0; }
+.module-fifteen .concluding-section { margin-top: 58px; }
 .article-body .reference a { overflow-wrap: anywhere; text-decoration-color: var(--rose); text-underline-offset: 3px; }
 .article-topic { max-width: 640px; margin: 30px auto 0; color: var(--plum); font-family: var(--serif); font-size: clamp(1rem, 1.7vw, 1.25rem); font-style: italic; line-height: 1.5; }
 .module-eight .article-topic + .article-meta, .module-nine .article-topic + .article-meta { margin-top: 18px; }
@@ -222,5 +225,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--rose); outline-
   .module-fourteen .article-header h1 { font-size: clamp(2.35rem, 11vw, 3.5rem); }
   .module-fourteen .article-header .eyebrow { width: calc(100% - 24px); margin-inline: auto; font-size: .5rem; letter-spacing: .07em; line-height: 1.5; }
   .module-fourteen .article-topic { width: calc(100% - 32px); font-size: .95rem; }
+  .module-fifteen { max-width: 100%; overflow-x: hidden; }
+  .module-fifteen .article-header h1 { font-size: clamp(2.15rem, 10vw, 3.35rem); }
+  .module-fifteen .article-header .eyebrow { width: calc(100% - 24px); margin-inline: auto; font-size: .5rem; letter-spacing: .07em; line-height: 1.5; }
+  .module-fifteen .article-topic { width: calc(100% - 32px); font-size: .95rem; }
   .explore { padding-block: 85px; }.explore-card { min-height: 210px; padding: 28px; }.explore-card h3 { margin-top: 42px; }.archive-page { padding-top: 75px; }.patterns-page { padding-block: 85px; }.patterns-page + .patterns-page, .pattern-snapshot, .method-shift + .patterns-page { padding-block: 72px; }.method-shift { padding-block: 42px; }.method-shift > div { padding-left: 18px; }.future-patterns { margin-bottom: 85px; padding: 32px 24px; }.about-page { padding-top: 20px; }.breadcrumb { padding-top: 32px; }.module-page .article-header { padding-top: 42px; }
 }

@@ -1,3 +1,5 @@
 User-agent: *
 Disallow: /anewsphere/
 
+Sitemap: https://literacyinprogress.com/sitemap.xml
+
